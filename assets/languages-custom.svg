@@ -5,15 +5,15 @@
 
 <circle cx="38" cy="100" r="6" fill="#3178c6"/>
 <text x="54" y="105" fill="#f0f6fc" font-family="Arial" font-size="14">TypeScript</text>
-<text x="650" y="105" text-anchor="end" fill="#8b949e" font-family="Arial" font-size="13">60.7%</text>
+<text x="650" y="105" text-anchor="end" fill="#8b949e" font-family="Arial" font-size="13">60.8%</text>
 <rect x="54" y="115" width="580" height="7" rx="3.5" fill="#21262d"/>
-<rect x="54" y="115" width="352.3" height="7" rx="3.5" fill="#3178c6"/>
+<rect x="54" y="115" width="352.4" height="7" rx="3.5" fill="#3178c6"/>
 
 <circle cx="38" cy="134" r="6" fill="#3572A5"/>
 <text x="54" y="139" fill="#f0f6fc" font-family="Arial" font-size="14">Python</text>
 <text x="650" y="139" text-anchor="end" fill="#8b949e" font-family="Arial" font-size="13">15.0%</text>
 <rect x="54" y="149" width="580" height="7" rx="3.5" fill="#21262d"/>
-<rect x="54" y="149" width="87.1" height="7" rx="3.5" fill="#3572A5"/>
+<rect x="54" y="149" width="87.0" height="7" rx="3.5" fill="#3572A5"/>
 
 <circle cx="38" cy="168" r="6" fill="#DA5B0B"/>
 <text x="54" y="173" fill="#f0f6fc" font-family="Arial" font-size="14">Jupyter Notebook</text>
